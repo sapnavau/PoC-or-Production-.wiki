@@ -1,4 +1,4 @@
-Is it really a PoC or is my client is asking too much?# # # 
+Is it really a PoC my client is asking too much?
 
 ![How distinguish a PoC from full integration - For Dummies](https://dev.matlogica.com/matlogica/assets/PoC.png)
 
@@ -19,7 +19,7 @@ The **PoC is always small-scale and short-term** — we’re talking weeks, not 
 
 A PoC can be free, it can paid by the client, and even some PoC investment can be refunded if the project moves to production. Another option is having the PoCs open-source and free!
 
-# But sometimes the client perceived much more from a PoC!
+# But sometimes the clients expect much more from a PoC!
 
 But when expectations start looking like full scope, full feature set, every test is expected to pass, and the release is in production (or production-like environment), it’s no longer a PoC. Think about it: if you're worried about every test passing, full feature set, full production deployment, the associated process changes, SLAs, support contracts, and escrow agreements, you’ve already decided and you don’t need a PoC - but a full integration! Or you might be in group 2), above. Alternatively, if you’re considering all these aspects before having answered the obvious questions, you are wasting everyone’s time!
 
